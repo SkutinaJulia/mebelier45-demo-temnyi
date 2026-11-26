@@ -26,7 +26,7 @@
 <main>
   <svg class="logo" viewBox="0 0 108 108" width="44" height="44" aria-hidden="true"><path d="M8 4H92M8 4V34H100V66H8V98H100M16 98v7M92 98v7" fill="none" stroke="#f2efe9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="18" y="9" width="82" height="21" rx="3" fill="#e91e24"/><rect x="8" y="39" width="84" height="23" rx="3" fill="#9b0a10"/><rect x="12" y="71" width="88" height="23" rx="3" fill="#e91e24"/></svg>
   <h1>Спасибо! Заявка отправлена</h1>
-  <p>Свяжемся с вами в течение рабочего дня, уточним размеры и пожелания по мебели. Если хотите дополнить заявку или прислать план помещения, напишите Егору в MAX.</p>
+  <p>Свяжемся с вами в течение рабочего дня, уточним размеры и пожелания по мебели. Если хотите дополнить заявку или прислать план помещения, напишите нам в MAX.</p>
   
   <div class="row">
     <a class="btn btn--main" href="https://max.ru/u/f9LHodD0cOJkFJcMz3HbxDImPWwGbqYE0Ze5ddG5tLiioQuZuNE8mPDQDrk" target="_blank" rel="noopener">Написать в MAX</a>
