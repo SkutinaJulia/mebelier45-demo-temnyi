@@ -1,0 +1,38 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>Заявка отправлена · Мебельер45</title>
+<!-- Цель Метрики «Заявка»: посещение страницы, URL содержит spasibo -->
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0f1512; color: #e9e4da; font: 16px/1.6 Manrope, "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 34rem; padding: 2.5rem 1.25rem; }
+  .logo { display: block; margin-bottom: 2rem; }
+  h1 { font-family: Piazzolla, Georgia, serif; font-weight: 600; font-size: 2.2rem; line-height: 1.15; margin: 0 0 1rem; color: #f2efe9; }
+  p { color: #cfc9bf; margin: 0 0 1rem; }
+  .demo { color: #a09b93; font-size: .9rem; border-left: 2px solid #d99a3e; padding-left: .8rem; }
+  .row { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+  .btn { display: inline-block; padding: .85rem 1.4rem; border-radius: 4px; text-decoration: none; font-weight: 600; }
+  .btn--main { background: #d99a3e; color: #14110b; }
+  .btn--line { border: 1px solid rgb(242 239 233 / .35); color: #f2efe9; }
+.btn:focus-visible{outline:2px solid #f2efe9;outline-offset:4px}.btn:hover{filter:brightness(1.1)}@media(max-width:520px){.row{flex-direction:column}.btn{text-align:center}h1{font-size:2rem}}
+</style>
+<!-- Yandex.Metrika counter --><script>(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t);a=e.getElementsByTagName(t)[0];k.async=1;k.src=r;a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=114705529','ym');ym(114705529,'init',{ssr:true,webvisor:true,clickmap:true,ecommerce:"dataLayer",referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});</script><!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<main>
+  <svg class="logo" viewBox="0 0 108 108" width="44" height="44" aria-hidden="true"><path d="M8 4H92M8 4V34H100V66H8V98H100M16 98v7M92 98v7" fill="none" stroke="#f2efe9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="18" y="9" width="82" height="21" rx="3" fill="#e91e24"/><rect x="8" y="39" width="84" height="23" rx="3" fill="#9b0a10"/><rect x="12" y="71" width="88" height="23" rx="3" fill="#e91e24"/></svg>
+  <h1>Спасибо! Заявка отправлена</h1>
+  <p>Свяжемся с вами в течение рабочего дня, уточним размеры и пожелания по мебели. Если хотите дополнить заявку или прислать план помещения, напишите Егору в MAX.</p>
+  
+  <div class="row">
+    <a class="btn btn--main" href="https://max.ru/u/f9LHodD0cOJkFJcMz3HbxDImPWwGbqYE0Ze5ddG5tLiioQuZuNE8mPDQDrk" target="_blank" rel="noopener">Написать в MAX</a>
+    <a class="btn btn--line" href="/">На главную</a>
+  </div>
+</main>
+<noscript><div><img src="https://mc.yandex.ru/watch/114705529" style="position:absolute;left:-9999px" alt=""></div></noscript>
+</body>
+</html>
